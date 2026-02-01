@@ -1,0 +1,50 @@
+valentine.html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You ❤️</title>
+  <style>
+    body {
+      background: pink;
+      font-family: Arial;
+      text-align: center;
+      margin-top: 150px;
+    }
+    h1 {
+      font-size: 40px;
+    }
+    button {
+      font-size: 20px;
+      padding: 10px 20px;
+      margin: 20px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+    }
+    #no {
+      position: absolute;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Will you be my Valentine? 💖</h1>
+
+  <button onclick="yes()">Yes 💕</button>
+  <button id="no" onmouseover="move()">No 🙄</button>
+
+  <script>
+    function yes() {
+      document.body.innerHTML =
+        "<h1>YAYYY 💘💘<br>I love you!</h1>";
+    }
+
+    function move() {
+      const x = Math.random() * window.innerWidth;
+      const y = Math.random() * window.innerHeight;
+      document.getElementById("no").style.left = x + "px";
+      document.getElementById("no").style.top = y + "px";
+    }
+  </script>
+</body>
+</html>
